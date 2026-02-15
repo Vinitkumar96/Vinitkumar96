@@ -1,6 +1,6 @@
-# Hey there , I'm Vinit Kumar !!!!
+# Hello , I'm Vinit Kumar 
 
-##  About Me
+##  About Me :
 I'm a developer focused on building practical web and mobile apps while continuously improving my skills through hands-on projects.
 
 
